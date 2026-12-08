@@ -86,9 +86,9 @@ typedef struct {
     mach_msg_id_t     msgh_id;
 } mach_msg_header_t;
 ```
-
-| `msgh_bits` | remote, local 포트를 어떤 권한으로 다룰지 적는다. |
+| 필드 이름 | 정보 |
 | --- | --- |
+| `msgh_bits` | remote, local 포트를 어떤 권한으로 다룰지 적는다. |
 | `msgh_size` | message의 크기를 적는다. header 크기를 포함한다. 4의 배수여야 한다. |
 | `msgh_remote_port` | 목적지 포트 이름이다. 커널이 이 이름을 사용해 엔트리를 찾아 권한을 검사한다. |
 | `msgh_local_port` | 답장받을 포트 이름이다. 답장이 필요없으면 0으로 한다. |

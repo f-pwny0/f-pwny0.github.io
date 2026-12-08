@@ -6,19 +6,34 @@ order: 4
 
 ## whoami
 
-**f_pwny0** — 시스템 해킹을 공부하는 보안 전공 학생입니다.
+**pwny0**
 
-## 관심 분야
+## Interests
 
-- macOS / XNU 내부 구조 (Mach IPC, 커널)
-- Pwnable (Linux userland exploit)
-- 취약점 분석 (1-day)
+- XNU
+- Linux 
+- 1-day analysis
 
-## 시리즈
+## Awards
 
-- **XNU 맛보기** — Mach port부터 차근차근 정리하는 macOS 커널 시리즈
+| 연도 | 활동명 | 내용 |
+| --- |  --- | --- |
+| 2026 | 교내 JBU CTF | 운영위원 표창장 |
+| 2025 | 교내 JBU CTF | 운영위원 표창장 | 
+| " |  교내 JBU CTF |  우수상 (3위) |
+| 2024  | 제 29회 PoC 해킹캠프 |  우승 |
+
+## Activities
+
+| 연도 | 활동명 | 내용 |
+| --- | --- | --- |
+| " | 중부대학교 정보보호의 날 | 재학생 발표 |
+| 2026 | WHS 4기 교육생 | Windows Kernel 1-day 분석 |
+| 2025 | SCP x MJsec 연합세미나 | Evolving Constraints Evolving Exploits : FSOP 발표 |  
+| 2024(3년) | 중부대학교 정보보안 동아리 SCP | C언어 학습부장, 부회장 수행 |
+
+
 
 ## Links
 
-- GitHub: [f-pwny0](https://github.com/f-pwny0)
 - 이전 블로그 (Tistory): [f-pwny0.tistory.com](https://f-pwny0.tistory.com)
