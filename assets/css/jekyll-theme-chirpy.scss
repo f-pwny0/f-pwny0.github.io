@@ -1,0 +1,31 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}',
+  $font-family-base: (-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif),
+  $font-family-heading: (-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif)
+);
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* ===== custom (f_pwny0) ===== */
+:root { --mono: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace; --accent: #7ee787; }
+
+/* 코드 */
+code, pre, kbd, .highlight { font-family: var(--mono) !important; }
+
+/* 사이드바 소개: 이탤릭 제거 */
+#sidebar .site-subtitle, #sidebar .site-subtitle.fst-italic { font-style: normal !important; }
+
+/* 본문 제목에 마크다운 # 표시 */
+.content h2::before { content: '## '; color: var(--accent); font-family: var(--mono); }
+.content h3::before { content: '### '; color: var(--accent); font-family: var(--mono); }
+
+/* 본문 줄간격 */
+.content p, .content li { line-height: 1.8; }
