@@ -19,7 +19,7 @@ recv.c에서는 COPY_SEND를 이용해 나중에도 전송이 가능하게 코�
 
 중요한 부분으로, 메시지를 받으면 받은 메시지의 header의 local_port와 remote_port가 뒤집히게 된다.
 
-이때 값들이 내 태스트의 포트 이름으로 변경된다.
+이때 값들이 내 태스크의 포트 이름으로 변경된다.
 
 즉, 그대로 remote_port에 대답을 전송하면 된다.
 
@@ -70,7 +70,17 @@ int main(){
 
 저번이랑 달라진 부분은 send.c 에서도 메시지를 받는 구조체가 추가된것이다.
 
-이것 말고는 딱히 짚을게 없다.
+아래 부분이 중요한데, msgh_local_port 필드에 답장 받을 포트 이름을 적어준다.
+
+MACH_MSGH_BITS에도 local 필드에 MAKE_SEND로 값을 전달해준다.
+
+MAKE SEND로 전달하는 이유는, l_port 포트에 대한 SEND권한이 send.c 태스크에는 없기에, COPY_SEND가 아닌, MAKE_SEND로 전달한다.
+
+```c
+    mydata.header.msgh_bits = MACH_MSGH_BITS(MACH_MSG_TYPE_COPY_SEND, MACH_MSG_TYPE_MAKE_SEND);
+    mydata.header.msgh_remote_port = port;
+    mydata.header.msgh_local_port = l_port;
+```
 
 ```c
 #include<stdio.h>
